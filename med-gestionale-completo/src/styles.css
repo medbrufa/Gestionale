@@ -1,0 +1,20 @@
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #111827;
+  background: #f8fafc;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8fafc; }
+.app-shell { min-height: 100vh; padding: 24px; }
+.container { max-width: 1100px; margin: 0 auto; }
+.topbar { margin-bottom: 24px; }
+.page-title { margin: 0; font-size: 32px; }
+.muted { color: #64748b; }
+.card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+}
